@@ -3,6 +3,10 @@ Baseline: 2026-11-30 • Status: proposed, awaiting owner review
 
 Self-hosted PDF ingestion, processing and search platform; a deliberate learning vehicle for Java backend engineering and distributed systems. This pack is repository-ready Markdown, CSV and YAML, not an implemented application.
 
+## Portfolio
+
+[How DocGrid checks database migrations locally](showcase/local-verification.md) shows the verification flow, PowerShell and Java excerpts, and the local test results.
+
 ## Reading order
 1. `docs/01-charter.md` — business scope and stakeholders.
 2. `docs/02-SRS.md` — normative requirements and acceptance criteria.
