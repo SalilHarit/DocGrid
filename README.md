@@ -7,9 +7,11 @@ Self-hosted PDF ingestion, processing and search platform; a deliberate learning
 
 [How DocGrid checks database migrations locally](showcase/local-verification.md) shows the verification flow, PowerShell and Java excerpts, and the local test results.
 
+[Public requirements and acceptance criteria](showcase/requirements.md) describes the planned capabilities and the checks that will show they work.
+
 ## Reading order
 1. `docs/01-charter.md` — business scope and stakeholders.
-2. `docs/02-SRS.md` — normative requirements and acceptance criteria.
+2. `showcase/requirements.md` — public requirements and acceptance criteria.
 3. `docs/03-architecture.md` — staged HLD and boundaries.
 4. `docs/04-detailed-design.md` — first vertical slice and durable jobs.
 5. `contracts/openapi.yaml` — proposed stage-1 interface.
