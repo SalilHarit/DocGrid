@@ -15,6 +15,10 @@ flowchart LR
 
 The foundation check passed five local tests, including the migration test. Each reviewer needs a working Java and Docker setup. The review records the commit and the observed result.
 
+## Run the migration check
+
+The [runnable PostgreSQL and Flyway smoke test](postgres-flyway-smoke/) packages the baseline migration and its assertions in a standalone example.
+
 ## Code excerpts
 
 The verifier hashes the checked-in Gradle Wrapper JAR before executing it. If it differs from the pinned checksum, the check stops before starting Gradle.

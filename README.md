@@ -7,6 +7,8 @@ Self-hosted PDF ingestion, processing and search platform; a deliberate learning
 
 [How DocGrid checks database migrations locally](showcase/local-verification.md) shows the verification flow, PowerShell and Java excerpts, and the local test results.
 
+[Run the PostgreSQL and Flyway smoke test](showcase/postgres-flyway-smoke/) to apply the baseline migration to a disposable database and verify that rerunning it applies no changes.
+
 [Public requirements and acceptance criteria](showcase/requirements.md) describes the planned capabilities and the checks that will show they work.
 
 ## Reading order
